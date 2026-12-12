@@ -1,0 +1,142 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eeeae2; color: white; font-family: Arial, Helvetica, sans-serif; }
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; min-height: 100vh; padding: 5vh 4vw; }
+.poster { position: relative; display: grid; min-height: 90vh; overflow: hidden; isolation: isolate; background: #27333a; }
+.poster-photo { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.chile-photo { background-image: linear-gradient(155deg, rgba(20,45,53,.18), rgba(20,45,53,.38)), url("https://images.unsplash.com/photo-1668052785861-a1e5bf4fcf3d?auto=format&fit=crop&w=1400&q=82"); background-color: #455d61; }
+.denmark-photo { background-image: linear-gradient(170deg, rgba(20,45,53,.08), rgba(20,45,53,.35)), url("https://images.unsplash.com/photo-1572438749634-04bb6b700376?auto=format&fit=crop&w=1400&q=82"); background-color: #40545b; }
+.finland-photo { background-image: linear-gradient(155deg, rgba(20,45,53,.08), rgba(20,45,53,.35)), url("https://images.unsplash.com/photo-1564857170582-80855988d55e?auto=format&fit=crop&w=1400&q=82"); background-color: #52716b; }
+.car-photo { background-image: linear-gradient(155deg, rgba(16,35,58,.18), rgba(16,35,58,.38)), url("https://unsplash.com/photos/m-b81gOjxv4/download?auto=format&fit=crop&w=1400&q=82"); background-color: #405d65; }.poster-photo::after { content: ""; position: absolute; inset: 0; opacity: .55; background: repeating-linear-gradient(125deg, transparent 0 40px, rgba(255,255,255,.12) 41px 44px, transparent 45px 90px); }
+.flag { position: absolute; z-index: 1; top: 8%; left: 50%; width: 100%; aspect-ratio: 3 / 2; transform: translateX(-50%) rotate(-5deg) scale(1.15); opacity: .62; filter: saturate(1.15); }
+.poster-overlay { position: absolute; z-index: 2; inset: 0; background: linear-gradient(transparent 35%, rgba(4,12,16,.9) 100%); }
+.poster-text { position: relative; z-index: 3; align-self: end; padding: 2rem; }
+.poster-text p, .poster-text small { margin: 0; text-transform: uppercase; letter-spacing: .2em; font-size: .72rem; }
+.poster-text h1 { margin: .5rem 0 .35rem; font-size: clamp(2rem, 4vw, 4.2rem); letter-spacing: .07em; }
+/* Students: add your flag elements and flag-specific grid rules below. */
+.chile-flag {
+  display: grid;
+  grid-template-columns: 1fr 2fr; 
+  grid-template-rows: 1fr 1fr;    
+  width: 300px;
+  height: 200px; 
+  border: 1px solid #ccc;
+  position: relative;
+}
+
+.blue-square {
+  background-color: #0039A6; 
+  grid-column: 1;
+  grid-row: 1;
+  display: grid;
+  place-items: center;
+}
+
+.white-rect {
+  background-color: #FFFFFF; 
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.red-stripe {
+  background-color: #D52B1E; 
+  grid-column: 1 / span 2;
+  grid-row: 2;
+}
+
+.star {
+  color: #FFFFFF;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.fflag {
+  display: grid;
+  
+  grid-template-columns: 4fr 3fr 11fr;
+  
+  grid-template-rows: 4fr 3fr 4fr;
+  
+  width: 360px;  
+  height: 220px; 
+  background-color: #ffffff;
+  position: relative;
+  border: 1px solid #dddddd; 
+}
+
+
+.blue-cross-horiz {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  background-color: #003580;
+}
+
+
+.blue-cross-vert {
+  grid-column: 2;
+  grid-row: 1 / -1;
+  background-color: #003580;
+}
+.denmark-flag {
+  display: grid;
+  grid-template-columns: 12fr 4fr 21fr; 
+  grid-template-rows: 12fr 4fr 12fr;
+  width: 370px;
+  height: 280px;
+  background-color: #c8102e; 
+}
+
+.denmark-flag .white {
+  background-color: #ffffff; 
+}
+.carflag {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+  overflow: hidden;
+  background-color: #003082; 
+}
+
+.stripe {
+  width: 100%;
+  height: 100%;
+}
+
+.stripe.blue {
+  background-color: #003082;
+}
+
+.stripe.white {
+  background-color: #FFFFFF;
+}
+
+.stripe.green {
+  background-color: #289728;
+}
+
+.stripe.yellow {
+  background-color: #FFCE00;
+}
+
+.vertical-red {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20%;
+  background-color: #D21034; /* Red stripe */
+}
+
+.carstar {
+  position: absolute;
+  top: 15px;
+  left: 25px;
+  color: #FFCE00; /* Yellow star */
+  font-size: 28px;
+  line-height: 1;
+}
+
+@media (max-width: 1100px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 650px) { .gallery { grid-template-columns: 1fr; } .poster { min-height: 70vh; } }

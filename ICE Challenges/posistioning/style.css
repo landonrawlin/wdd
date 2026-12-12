@@ -1,0 +1,113 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eeeeee;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+/* Main Post */
+.post {
+  width: 100%;
+  max-width: 704px;
+  background-color: white;
+}
+
+/* Header */
+.header {
+  height: 88px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+}
+
+/* Profile */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile h3 {
+  color: #536576;
+  font-size: 22px;
+}
+
+/* Time and Menu */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  color: #d3d8dc;
+  font-size: 20px;
+}
+
+/* Main Image */
+.main-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* Footer */
+.footer {
+  height: 70px;
+  padding: 0 23px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #c1c7cc;
+  font-size: 22px;
+}
+
+/* Left Footer Icons */
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+/* Comments */
+.comments {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Likes */
+.likes {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.likes span:first-child {
+  font-weight: bold;
+}
+
+/* Material Icons */
+.material-icons {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+.material-icons:hover {
+  color: #ff6464;
+}
